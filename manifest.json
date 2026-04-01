@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "LinkedIn Comment Generator",
+    "version": "1.0",
+    "description": "A simple extension to generate suggestions on comments for LinkedIn posts",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://api.perplexity.ai/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": ["https://www.linkedin.com/*"],
+            "js": ["content.js"]
+        }
+    ],
+    "action": {
+        "default_popup": "options.html",
+        "default_icon": {
+            "16": "icon.png",
+            "48": "icon.png",
+            "128": "icon.png"
+        }
+    }
+}
